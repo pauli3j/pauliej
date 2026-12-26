@@ -1,12 +1,5 @@
 # Use the official Node.js image as the base image
-FROM node:18-bullseye-slim
-
-# Install necessary dependencies for sharp
-RUN apt-get update && apt-get install -y \
-  build-essential \
-  libc6-dev \
-  libvips-dev \
-  python3
+FROM node:24-trixie-slim
 
 # Set the working directory in the container
 WORKDIR /app
@@ -15,7 +8,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 
 # Install dependencies
-RUN npm install
+RUN npm ci
 
 # Copy the rest of the application code
 COPY . .
