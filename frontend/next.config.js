@@ -1,8 +1,7 @@
-const withTM = require('next-transpile-modules')(['shadcn-ui']);
 const webpack = require('webpack');
 const NodeSchemePlugin = require('./custom-webpack-plugin');
 
-module.exports = withTM({
+module.exports = {
   env: {
     NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL,
   },
@@ -47,4 +46,4 @@ module.exports = withTM({
     );
     return config;
   },
-});
+};

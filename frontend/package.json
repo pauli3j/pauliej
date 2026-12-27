@@ -16,13 +16,11 @@
         "clsx": "^2.1.1",
         "https-browserify": "^1.0.0",
         "lucide-react": "^0.379.0",
-        "next": "latest",
+        "next": "^15.5.31",
         "next-themes": "^0.3.0",
-        "next-transpile-modules": "^10.0.1",
         "process": "^0.11.10",
-        "react": "latest",
-        "react-dom": "latest",
-        "shadcn-ui": "latest",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
         "stream-browserify": "^3.0.0",
         "stream-http": "^3.2.0",
         "tailwind-merge": "^2.3.0",
@@ -31,7 +29,12 @@
     },
     "devDependencies": {
         "autoprefixer": "^10.4.19",
-        "postcss": "^8.4.38",
+        "postcss": "^8.5.23",
         "tailwindcss": "^3.4.3"
+    },
+    "overrides": {
+        "next": {
+            "postcss": "^8.5.23"
+        }
     }
 }
